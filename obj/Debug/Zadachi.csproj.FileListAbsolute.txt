@@ -1,0 +1,17 @@
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\bin\Debug\Zadachi.exe.config
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\bin\Debug\Zadachi.exe
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\bin\Debug\Zadachi.pdb
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\obj\Debug\Zadachi.csproj.AssemblyReference.cache
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\obj\Debug\Zadachi.Form1.resources
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\obj\Debug\Zadachi.Properties.Resources.resources
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\obj\Debug\Zadachi.csproj.GenerateResource.cache
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\obj\Debug\Zadachi.csproj.CoreCompileInputs.cache
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\obj\Debug\Zadachi.exe
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\obj\Debug\Zadachi.pdb
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\obj\Debug\Zadachi.exe.config
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\obj\Debug\Zadachi.Form2.resources
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\obj\Debug\Zadachi.HomeScreen.resources
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\obj\Debug\Zadachi.Form3.resources
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\obj\Debug\Zadachi.Form4.resources
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\obj\Debug\Zadachi.Form5.resources
+C:\Users\ahmad\source\repos\Zadachi\Zadachi\obj\Debug\Zadachi.Form6.resources
